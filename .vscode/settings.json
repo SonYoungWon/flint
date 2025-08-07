@@ -1,0 +1,5 @@
+{
+  "java.configuration.updateBuildConfiguration": "interactive",
+  "cmake.sourceDirectory": "/Users/son-yeong-won/SONSign/flint/linux",
+  "java.compile.nullAnalysis.mode": "automatic"
+}

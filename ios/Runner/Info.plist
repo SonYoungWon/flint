@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CADisableMinimumFrameDurationOnPhone</key>
+	<true/>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>Flint</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>flint</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleSignature</key>
+	<string>????</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLName</key>
+			<string>com.makeflint.flint</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>makeflint.page.link</string>
+				<string>fb691350372432552</string>
+			</array>
+		</dict>
+	</array>
+	<key>FacebookAppID</key>
+	<string>691350372432552</string>
+	<key>FacebookClientToken</key>
+	<string>c1e295829731f923ba6d77fadeac7c5e</string>
+	<key>FacebookDisplayName</key>
+	<string>Flint</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<true/>
+	</dict>
+	<key>NSCameraUsageDescription</key>
+	<string>When allowed, you can post questions with photos you take. You can also take pictures and use them as your profile photos.</string>
+	<key>NSContactsUsageDescription</key>
+	<string>When allowed, Flint will use your contacts so that you can avoid acquaintances on the app.</string>
+    <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+    <string>Flint uses real-time location of user to get the distance between users to show them profile cards of nearby users</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>When allowed, Flint will calculate approximate distance between users and it will be displayed.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Flint needs microphone access to record a video. You can use it when you post a question.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Flint will save photos and videos to your photo library. You can use them when you post a question.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>When allowed, you can post questions with photos from your library. You can also use them as your profile pictures.</string>
+	<key>NSUserTrackingUsageDescription</key>
+	<string>사용자 맞춤 추천 콘텐츠 제공을 위해 사용됩니다.</string>
+	<key>NSAdvertisingAttributionReportEndpoint</key>
+	<string>https://appsflyer-skadnetwork.com/</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>fetch</string>
+		<string>remote-notification</string>
+	</array>
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+	<key>UIMainStoryboardFile</key>
+	<string>Main</string>
+	<key>UIStatusBarHidden</key>
+	<true/>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>UIViewControllerBasedStatusBarAppearance</key>
+	<false/>
+	<key>UIApplicationSupportsIndirectInputEvents</key>
+	<true/>
+</dict>
+</plist>
